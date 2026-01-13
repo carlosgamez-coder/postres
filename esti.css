@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    display: flex;
+    height: 100vh;
+}
+
+/* Menú lateral */
+.menu {
+    width: 200px;
+    background: #000;
+    padding: 20px;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.menu a:hover {
+    color: gold;
+}
+
+/* Contenido principal */
+.principal {
+    flex: 1;
+}
+
+/* Encabezado */
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* iframe */
+iframe {
+    width: 100%;
+    height: calc(100vh - 120px);
+}
